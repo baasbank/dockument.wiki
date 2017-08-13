@@ -7,6 +7,14 @@ email, or any other method with the owners of this repository before making a ch
 
 Please note we have a code of conduct, please follow it in all your interactions with the project.
 
+## Code Writing Convention
+
+* All Javascript MUST be written in >= ES6 and should use Babel to transpile down to ES5
+
+* Classes/modules MUST use the >=ES6 methods of module imports and exports.
+
+* Ensure you have extended airbnb eslint rules 
+
 ## Pull Request Process
 
 1. Update the README.md with details of changes to the interface, this includes new environment 
